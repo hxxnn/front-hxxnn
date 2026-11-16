@@ -3,6 +3,24 @@
 Liquid glass / 클레이모피즘 기반 프론트엔드 디자인 플러그인 (Claude Code).
 Anthropic 공식 `frontend-design` 스킬의 구조를 참고해 만든 개인용 플러그인입니다.
 
+## 미리보기
+
+같은 틀(레일과 선택 물방울, 떠 있는 상단 바, 유리 패널, 색상 설정 패널)에 **주제와 데이터에 따라 위젯 구성이 달라지는** 모습입니다. 두 화면 모두 템플릿의 `CONFIG`만 바꿔 만들었습니다.
+
+**운동 기록**: 위젯 7개, 선 차트, 순위 목록, 진행률 3개
+
+![운동 기록 대시보드](docs/images/dashboard-workout.gif)
+
+**서버 상태**: 위젯 5개, 시리즈 3개 막대 차트, 부호 없는 표
+
+![서버 상태 대시보드](docs/images/dashboard-server.gif)
+
+GIF에는 처음 열 때의 순차 등장, 차트 툴팁, 레일의 물방울 이동, 색상 설정으로 팔레트를 바꾸는 장면이 담겨 있습니다. 직접 열어 볼 수 있습니다.
+
+- 운동 기록: https://hxxnn.github.io/front-hxxnn/examples/dashboard-workout/index.html
+- 서버 상태: https://hxxnn.github.io/front-hxxnn/examples/dashboard-server/index.html
+- 빈 템플릿: https://hxxnn.github.io/front-hxxnn/skills/front-design/assets/dashboard-template.html
+
 ## 구성
 
 ```
@@ -20,6 +38,7 @@ skills/front-design/assets/
   rail-goo.js                   레일 선택 물방울(WebGL). 템플릿과 같은 폴더에 함께 복사
 .claude-plugin/marketplace.json 마켓플레이스 등록 파일
 examples/                       지침으로 만든 시험작(가계부, 대시보드 v1~v3, 운동 기록, 서버 상태)
+docs/images/                    README 미리보기 GIF
 ```
 
 ## 핵심 원칙
